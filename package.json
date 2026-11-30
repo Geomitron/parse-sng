@@ -14,7 +14,7 @@
     "test": "tsx --trace-warnings ./test.ts"
   },
   "dependencies": {
-    "binary-parser": "^2.2.1",
+    "binary-parser": "^2.3.0",
     "eventemitter3": "^5.0.1"
   },
   "devDependencies": {
