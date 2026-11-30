@@ -1,5 +1,11 @@
 # parse-sng
 
+## 4.0.4
+
+### Patch Changes
+
+- 408ebcc: Require binary-parser 2.3.0 or later, for its security fix.
+
 ## 4.0.3
 
 ### Patch Changes
