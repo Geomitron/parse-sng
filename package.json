@@ -4,6 +4,10 @@
   "description": "A library that parses the .sng file format.",
   "author": "Geo",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Geomitron/parse-sng.git"
+  },
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
