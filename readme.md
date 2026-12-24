@@ -1,22 +1,22 @@
-`.sng` is a simple and generic binary container format that groups a list of files and metadata into a single file. The file format specification can be found here: https://github.com/mdsitton/SngFileFormat
+Use parse-sng to read `.sng` files. This general-purpose binary container stores files and metadata together in a single file. See the format specification at https://github.com/mdsitton/SngFileFormat
 
-Works in a browser context and Node.js v17.0.0 and later.
+The library runs in browsers and in Node.js v17.0.0 or later.
 
 # Testing
 
-Before running tests, you need the following:
+To prepare for testing, complete these steps.
 
-- Locally clone the repository
-- Install NodeJS >= v24.6.0
-- Run `npm i`
+1. Clone the repository locally.
+2. Install NodeJS >= v24.6.0.
+3. Run `npm i`.
 
-To run tests, use:
+Run the test script with the following command.
 
 ```bash
 $ npx tsx ./test.ts
 ```
 
-Note: running this will print usage information. Add command line arguments to this to specify testing parameters.
+If you omit either required argument, the script prints usage information. Specify the .sng file with `--inputFile` and the folder for the extracted files with `--outputFolder`.
 
 # API
 ```ts
